@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #383B53;
+    background-image: url('image/scene.jpg');
+    background-size: cover;
+    
+    color: white;
+ 
+
+}
+
+h1{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    
+}
+
+.container{
+    background-color: white;
+    background: transparent;
+    backdrop-filter: blur(10px); 
+    box-shadow: 0,0,10px, rgba(0,0,0,0.3);
+    border: 0.1px solid white;
+    /* background-color: #32213A; */
+    padding: 2rem;
+    border-radius: 1rem;
+    min-height: 45vh;
+    width: 55vh;
+    font-size: 1.2rem;
+    
+}
+
+form{
+    margin: 2rem 0 2rem 0;
+
+}
+
+form select,button,input{
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius:  0.75rem;
+}
+
+.dropdown select,
+.dropdown input {
+    width: auto;
+    flex: 1;
+}
+
+form input{
+    border: 1px solid lightgrey;
+    color: grey;
+    font-size: 1rem;
+    height: 3rem;
+    padding-left: 0.75rem;
+    
+}
+
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+.dropdown i{
+    font-size: 2rem;
+    margin-top: rem;
+}
+
+.select-container img{
+    padding-left: 5px;
+    
+    max-width: 2rem;
+    border-radius: 0.5rem;
+}
+
+.select-container{
+    border:1px solid lightgrey;
+    border-radius: 0.75rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 6rem;
+
+}
+
+.select-container select{
+    font-size: 1rem;
+    width: auto;   
+}
+
+.msg,.msg-rate{
+    margin: 2rem 0 2rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+form button{
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    height: 3rem;
+    cursor: pointer;
+    background-color: #32213A;
+}
